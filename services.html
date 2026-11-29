@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services and contact | Mitchel</title>
+<meta name="description" content="IT support, web design, graphic design and AI automation by Mitchel. Send a message to get started.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%230F2236'/%3E%3Cpath d='M13 35V15l11 13 11-13v20' fill='none' stroke='%23F3F6FA' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='38' cy='10' r='4' fill='%232F5BFF' stroke='%230F2236' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body data-page="services">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="site-header"></header>
+
+<main id="main">
+<section class="page-hero" aria-labelledby="h-services">
+<div class="wrap">
+<h1 id="h-services">Services</h1>
+<p class="lead">Pick what you need. I’ll take it from there.</p>
+</div>
+</section>
+
+<section class="section">
+<div class="wrap">
+<div class="svc-full" id="sv-full"></div>
+</div>
+</section>
+
+<section class="section tint" aria-labelledby="h-process">
+<div class="wrap">
+<div class="sec-head"><h2 id="h-process">How it works</h2></div>
+<ol class="steps">
+<li><h3>Tell me what you need</h3><p>Send a short message about the problem or project.</p></li>
+<li><h3>I reply with a plan</h3><p>I ask any questions and suggest a clear next step.</p></li>
+<li><h3>I do the work</h3><p>You’re kept up to date, in plain language.</p></li>
+<li><h3>You get a clean handover</h3><p>Everything explained, documented and working.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="section" aria-labelledby="h-faq">
+<div class="wrap">
+<div class="sec-head"><h2 id="h-faq">Questions</h2></div>
+<details><summary>What happens after I send a message?</summary><p>I reply by email, ask anything I need to know, and suggest a next step. There’s no pressure to go ahead.</p></details>
+<details><summary>Can I hire you for more than one thing?</summary><p>Yes. Jobs often overlap, like a website plus a logo, or a support fix plus a small automation.</p></details>
+<details><summary>How long will my job take?</summary><p>It depends on the job. I’ll give you a realistic estimate before we begin.</p></details>
+</div>
+</section>
+
+<section class="section tint" id="contact" aria-labelledby="h-contact">
+<div class="wrap contact">
+<div>
+<h2 id="h-contact">Let’s talk</h2>
+<p class="lead">Need support, a website, a logo or an automation? Tell me what you need and I’ll reply by email.</p>
+<p>Or email me directly at <a id="c-mail" href="#"></a>.</p>
+</div>
+<form class="card" id="cf">
+<label for="c-n">Your name</label><input id="c-n" name="name" autocomplete="name" required>
+<label for="c-e">Your email</label><input id="c-e" name="email" type="email" autocomplete="email" required>
+<label for="c-t">What do you need?</label>
+<select id="c-t" name="topic">
+<option>IT support</option><option>Web design</option><option>Graphic design</option><option>AI automation</option><option>Something else</option>
+</select>
+<label for="c-m">Message</label><textarea id="c-m" name="message" rows="5" required></textarea>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
+<p style="margin:1.2rem 0 0"><button class="btn" id="c-s" type="submit">Send message</button></p>
+<p id="c-st" role="status"></p>
+</form>
+</div>
+</section>
+
+</main>
+
+<footer class="site-footer" id="site-footer"></footer>
+<script src="script.js"></script>
+</body>
+</html>
