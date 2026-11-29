@@ -3,97 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mitchel – IT Support & Digital Builder</title>
-<meta name="description" content="Portfolio of Mitchel: IT support, web design, graphic design and AI automation.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
+<title>Mitchel | IT Support & Digital Builder</title>
+<meta name="description" content="Mitchel: IT support specialist who also designs websites and graphics and builds AI automations.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%230F2236'/%3E%3Cpath d='M13 35V15l11 13 11-13v20' fill='none' stroke='%23F3F6FA' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='38' cy='10' r='4' fill='%232F5BFF' stroke='%230F2236' stroke-width='2.5'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
-<body>
-<header><div class="bar">
-<a class="logo" href="#home">Mitchel</a>
-<nav aria-label="Main">
-<a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#games">Games</a><a href="#contact">Contact</a>
-</nav>
-<button id="theme" aria-label="Switch light or dark theme">◐</button>
-</div></header>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="site-header"></header>
 
-<main>
-<!-- HOME -->
-<section class="view" id="v-home" aria-labelledby="h-home">
-<div class="hero">
-<div>
-<div class="status"><span class="dot"></span>Open for work</div>
+<main id="main">
+<!-- HERO -->
+<section class="hero" aria-labelledby="h-home">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<div><span class="pill"><span class="dot"></span>Open for work</span></div>
 <h1 id="h-home">I fix what’s broken and automate what’s boring.</h1>
 <p class="lead">Hi, I’m Mitchel. IT support is my main job. I also design websites and graphics, and build AI automations that save people time.</p>
-<p><a class="btn" href="#projects">See my work</a> <a class="btn ghost" href="#contact">Get in touch</a></p>
+<p class="actions"><a class="btn" href="services.html#contact">Work with me</a><a class="btn ghost" href="projects.html">See my work</a></p>
 </div>
 <div class="ticket" aria-live="polite">
 <div class="ticket-h"><span>Try my help desk</span><span id="tk-id">Ticket #0001</span></div>
 <div class="ticket-b">
-<p style="margin-bottom:.6rem">Pick a problem. See how I’d start.</p>
+<p style="margin-bottom:.8rem">Pick a problem. See how I’d start.</p>
 <div class="chips" id="tk-btns" style="margin:0"></div>
-<div id="tk-out"><p style="color:var(--muted)">No ticket yet. Choose a problem above.</p></div>
+<div id="tk-out"><p class="muted">No ticket yet. Choose a problem above.</p></div>
 </div>
 </div>
 </div>
 </section>
 
-<!-- ABOUT -->
-<section class="view" id="v-about" aria-labelledby="h-about">
-<h2 id="h-about">About me</h2>
-<p class="lead">I help people get back to work when technology gets in the way.</p>
-<p>I’m an IT support specialist who likes finding the real cause of a problem, then explaining the fix in plain language. Outside the help desk, I design websites and graphics, and I build small AI automations that remove repetitive tasks.</p>
-<p><em>Replace this paragraph with your own story: where you started, what you enjoy, and what you want to do next.</em></p>
-<div class="grid" style="margin-top:1.5rem">
-<div class="card"><h3>Main area</h3><p style="margin:0">IT Support</p></div>
-<div class="card"><h3>Other areas</h3><p style="margin:0">Web design, Graphic design, AI automation</p></div>
-<div class="card"><h3>Currently learning</h3><p style="margin:0">Cybersecurity</p></div>
+<!-- SERVICES -->
+<section class="section" aria-labelledby="h-svc">
+<div class="wrap">
+<div class="sec-head"><div><h2 id="h-svc">What I do</h2><p class="lead">One person for the fix, the website, the logo and the automation.</p></div><a class="sec-link" href="services.html">All services</a></div>
+<div class="grid" id="sv-home"></div>
+</div>
+</section>
+
+<!-- WORK -->
+<section class="section tint" aria-labelledby="h-work">
+<div class="wrap">
+<div class="sec-head"><div><h2 id="h-work">Selected work</h2><p class="lead">Tools, guides and sites I’ve built.</p></div><a class="sec-link" href="projects.html">All projects</a></div>
+<div class="rows" id="pr-list"></div>
 </div>
 </section>
 
 <!-- SKILLS -->
-<section class="view" id="v-skills" aria-labelledby="h-skills">
-<h2 id="h-skills">Skills</h2>
-<p>Tap a skill to read more. Filter by area.</p>
-<div class="chips" id="sk-f"></div>
-<div class="grid" id="sk-g"></div>
+<section class="section" aria-labelledby="h-skills">
+<div class="wrap">
+<div class="sec-head"><div><h2 id="h-skills">What I’m good at</h2><p class="lead">A snapshot of my main skills.</p></div><a class="sec-link" href="skills.html">Every skill</a></div>
+<div class="snap" id="sk-snap"></div>
+</div>
 </section>
 
-<!-- PROJECTS -->
-<section class="view" id="v-projects" aria-labelledby="h-projects">
-<h2 id="h-projects">Projects</h2>
-<p>Four projects so far, with more on the way.</p>
-<div class="grid" id="pr-g"></div>
+<!-- ABOUT -->
+<section class="section tint" aria-labelledby="h-about">
+<div class="wrap split">
+<div>
+<h2 id="h-about">Technology should get out of your way</h2>
+<p>I’m an IT support specialist who likes finding the real cause of a problem, then explaining the fix in plain language. Outside the help desk, I design websites and graphics, and I build small automations that remove repetitive tasks.</p>
+<p><a class="btn ghost" href="about.html">More about me</a></p>
+</div>
+<div class="card glance">
+<dl>
+<dt>Main area</dt><dd>IT support</dd>
+<dt>Also</dt><dd>Web design, graphic design, AI automation</dd>
+<dt>Currently learning</dt><dd>Cybersecurity</dd>
+</dl>
+</div>
+</div>
 </section>
 
 <!-- GAMES -->
-<section class="view" id="v-games" aria-labelledby="h-games">
-<h2 id="h-games">Games</h2>
-<p>Four small games I built. Each one opens in its own tab.</p>
-<div class="grid" id="gm-g" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))"></div>
+<section class="section" aria-labelledby="h-games">
+<div class="wrap">
+<div class="sec-head"><div><h2 id="h-games">Take a break</h2><p class="lead">Small games I built. Each opens in its own tab.</p></div><a class="sec-link" href="games.html">All games</a></div>
+<div class="games" id="gm-mini"></div>
+</div>
 </section>
 
-<!-- CONTACT -->
-<section class="view" id="v-contact" aria-labelledby="h-contact">
-<h2 id="h-contact">Contact</h2>
-<p>Need support, a website, a logo or an automation? Tell me what you need and I’ll reply by email.</p>
-<form class="card" id="cf" style="max-width:560px">
-<label for="c-n">Your name</label><input id="c-n" name="name" autocomplete="name" required>
-<label for="c-e">Your email</label><input id="c-e" name="email" type="email" autocomplete="email" required>
-<label for="c-t">What do you need?</label><input id="c-t" name="topic" placeholder="IT support, website, logo, automation…">
-<label for="c-m">Message</label><textarea id="c-m" name="message" rows="5" required></textarea>
-<input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
-<p style="margin:1rem 0 0"><button class="btn" id="c-s" type="submit">Send message</button></p>
-<p id="c-st" role="status" style="margin:.8rem 0 0;font-weight:600"></p>
-<p style="margin:.5rem 0 0;color:var(--muted);font-size:.95rem">Or email me directly at <a id="c-mail" href="#"></a>.</p>
-</form>
-</section>
+<div class="wrap cta-wrap"><div class="cta">
+<h2>Have something to fix or build?</h2>
+<p>Tell me what you need and I’ll reply by email.</p>
+<p class="actions"><a class="btn" href="services.html#contact">Work with me</a><a class="btn ghost" href="projects.html">See my work</a></p>
+</div></div>
 </main>
-<footer>© <span id="yr"></span> Mitchel · Built with Mishy Techie</footer>
 
+<footer class="site-footer" id="site-footer"></footer>
 <script src="script.js"></script>
 </body>
 </html>
