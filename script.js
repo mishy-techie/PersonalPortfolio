@@ -87,11 +87,22 @@ const P = [
 
 /* [emoji, name, description, link] */
 const G = [
+  ["☃️", "Snowman Meltdown", "Hangman, but nobody gets hanged. Guess the word before Frosty melts.", "https://mishy-techie.github.io/hangman/"],
+  ["🔨", "Mole Patrol", "Whack the moles and spare the bunnies. Build combos for bonus points.", "https://mishy-techie.github.io/Whack-a-Mole/"],
+  ["🐻", "Quizzly Bear", "A trivia game with topics to pick from. Bear with me!", "https://mishy-techie.github.io/Quizzly-Bear/"],
   ["🔮", "Mirage", "A memory game where the board moves. Match the pairs before the cards swap places.", "https://mishy-techie.github.io/Mirage/"],
   ["💎", "Treasure number", "A number guessing game. Find the hidden treasure number.", "https://mishy-techie.github.io/treasure-number/"],
   ["✂️", "Rock paper scissors", "Pick your move and beat the computer.", "https://mishy-techie.github.io/rock-paper-scissors/"],
   ["⭕", "Tic-tac-toe", "The classic three-in-a-row game.", "https://mishy-techie.github.io/tic-tac-toe/"]
 ];
+
+/* [name, link] */
+const SOCIAL = [
+  ["LinkedIn", "https://www.linkedin.com/in/mitchel-mugono"],
+  ["GitHub", GITHUB],
+  ["Pinterest", "https://www.pinterest.com/mishytechie/"]
+];
+const socialLinks = SOCIAL.map(x => `<a href="${x[1]}" target="_blank" rel="noopener">${x[0]}</a>`);
 
 /* ---------- HEADER, FOOTER ---------- */
 $("#site-header").innerHTML = `<div class="bar">${LOGO}
@@ -102,7 +113,7 @@ $("#site-header").innerHTML = `<div class="bar">${LOGO}
 $("#site-footer").innerHTML = `<div class="wrap foot-grid">
 <div>${LOGO}<p class="muted">IT support first. Websites, graphics and automations to match.</p></div>
 <div><h4>Pages</h4><ul>${NAV.map(n => `<li><a href="${n[1]}">${n[2]}</a></li>`).join("")}</ul></div>
-<div><h4>Get in touch</h4><ul><li><a href="mailto:${EMAIL}">${EMAIL}</a></li><li><a href="services.html#contact">Send a message</a></li><li><a href="${GITHUB}" target="_blank" rel="noopener">GitHub</a></li></ul></div>
+<div><h4>Get in touch</h4><ul><li><a href="mailto:${EMAIL}">${EMAIL}</a></li><li><a href="services.html#contact">Send a message</a></li></ul><h4 style="margin-top:1.2rem">Follow me</h4><ul>${SOCIAL.map(x => `<li><a href="${x[1]}" target="_blank" rel="noopener">${x[0]}</a></li>`).join("")}</ul></div>
 </div>
 <div class="wrap foot-base"><span>© ${new Date().getFullYear()} Mitchel</span><span>Built with Mishy Techie</span></div>`;
 
@@ -134,7 +145,9 @@ render("#pr-list", P.map(projectRow).join(""));
 
 /* games */
 render("#gm-full", G.map(g => `<div class="card game"><div class="em" aria-hidden="true">${g[0]}</div><h3>${g[1]}</h3><p>${g[2]}</p><a class="btn" href="${g[3]}" target="_blank" rel="noopener">Play in new tab</a></div>`).join(""));
-render("#gm-mini", G.map(g => `<a class="card game-mini" href="${g[3]}" target="_blank" rel="noopener"><span class="em" aria-hidden="true">${g[0]}</span>${g[1]}</a>`).join(""));
+render("#gm-mini", G.slice(0, 4).map(g => `<a class="card game-mini" href="${g[3]}" target="_blank" rel="noopener"><span class="em" aria-hidden="true">${g[0]}</span>${g[1]}</a>`).join(""));
+
+render("#c-social", socialLinks.join(", "));
 
 /* skills snapshot for home: first four of each main area */
 const cats = ["IT support", "Web design", "Graphic design", "AI automation", "Learning"];
